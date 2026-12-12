@@ -1,74 +1,77 @@
-# Nadeen Mahmoud
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Nadeen Ayman Mahmoud — Data Science and Artificial Intelligence, Zewail City of Science and Technology" src="assets/header-light.svg" width="100%">
+</picture>
 
-<h3 align="center">Data Science & Artificial Intelligence | Zewail City of Science and Technology</h3>
+I study Data Science and Artificial Intelligence at Zewail City of Science and Technology. My work centres on models whose behaviour can be inspected and whose evaluation holds up: cross-subject EEG emotion classification under leave-one-subject-out validation, leakage-aware image classification with Grad-CAM analysis, and retrieval-augmented and speech-enabled assistants built on locally hosted models.
 
-<p align="center">
-  <a href="https://linkedin.com/in/nadeen-mahmoud" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:nadeen.ndmahmoud@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<br>
 
----
+## Research interests
 
-### Professional Summary
-Senior Data Science and Artificial Intelligence student with a strong foundation in machine learning transparency, deep learning architectures, and big data processing. Native Arabic speaker with C1 professional proficiency in English, actively seeking internship opportunities to apply academic research to enterprise-level challenges.
+| Area | What I have worked on |
+|:--|:--|
+| **Interpretable machine learning** | Grad-CAM on a ResNet-18 plant-disease classifier; gradient saliency, Integrated Gradients and feature ablation on EEG models |
+| **EEG and physiological signals** | Subject-independent valence classification on DEAP; Pearson functional-connectivity sequences; LOSO evaluation design |
+| **Evaluation methodology** | Group-aware splitting against near-duplicate leakage; grouped cross-validation for model selection; macro and per-class reporting on held-out data |
+| **Language and speech systems** | Retrieval-augmented QA over policy documents; Arabic character- and word-level language models; Whisper-based speech input |
 
-**Academic & Research Focus:**
-* **Explainable AI (XAI):** Evaluating and interpreting complex classification models utilizing SHAP, LIME, Grad-CAM, Integrated Gradients, and ALE plots. 
-* **Deep Learning Architectures:** Researching and implementing advanced neural networks, including CNNs, LSTMs, and Transformers for predictive modeling and computer vision.
-* **Brain-Computer Interfaces (BCI):** Currently developing a graduation project focused on analyzing EEG signals via OpenBCI and Muse 2 hardware to control moving prosthetics.
-* **Core Coursework:** Recently completed advanced studies in Big Data and XAI.
+<br>
 
----
+## Selected work
 
-### Technical Proficiencies
+| Project | Problem, approach and evidence |
+|:--|:--|
+| [**Plant Disease Classification**](https://github.com/NadeenMahmoud-DSAI/Plant-Disease-Classification)<br><sub>Coursework, complete</sub> | 38-class leaf disease recognition on PlantVillage. Handcrafted colour/LBP features with a linear SVM against a fine-tuned ResNet-18, using duplicate-aware group splits and Grad-CAM error analysis.<br>**Evidence:** Test accuracy 83.11% (SVM) and 98.46% (ResNet-18) on 8,124 held-out images |
+| [**DEAP Emotion XAI**](https://github.com/NadeenMahmoud-DSAI/DEAP-Emotion-XAI)<br><sub>Team project, under revision</sub> | Subject-independent EEG valence classification on DEAP. Raw-signal CNNs, a connectivity-sequence LSTM and a CNN-BiLSTM with self-attention compared under leave-one-subject-out evaluation, with attribution maps for each.<br>**Evidence:** ZhaoCNN LOSO mean 70.1–74.3% across recorded runs; other figures under re-evaluation |
+| [**eTax Kiosk Agent**](https://github.com/NadeenMahmoud-DSAI/eTax-Kiosk-Agent)<br><sub>Team project, in development</sub> | A voice-driven service kiosk. LangGraph routes between a retrieval agent and an audit agent; faster-whisper for speech input; Llama 3 via Ollama; SQLite tools for taxpayer records.<br>**Evidence:** Working prototype; no quantitative evaluation yet |
+| [**Clinic Patient Assistant**](https://github.com/NadeenMahmoud-DSAI/Clinic-Patient-Assistant-RAG)<br><sub>Complete</sub> | Grounded answers to patient questions from clinic policy PDFs. Sentence-level chunking with overlap, MiniLM embeddings, FAISS retrieval and a refusal instruction for out-of-context questions.<br>**Evidence:** Command-line prototype |
+| [**Arabic Text Generation**](https://github.com/NadeenMahmoud-DSAI/Arabic-Text-Generation-LSTM)<br><sub>Complete</sub> | Arabic language modelling on a corpus built from 20 Arabic Wikipedia astronomy articles. Character-level SimpleRNN and LSTM, and a word-level LSTM, with checkpoints at 10, 20 and 50 epochs.<br>**Evidence:** Trained checkpoints included; no held-out evaluation |
+| [**DPCM Image Compression**](https://github.com/NadeenMahmoud-DSAI/DPCM-Image-Compression)<br><sub>Complete</sub> | Lossy predictive coding of grayscale images in Java. Order-1, planar order-2 and edge-adaptive predictors with uniform residual quantisation, evaluated on MSE and compression ratio.<br>**Evidence:** MSE 17.4–18.0 at 32 levels and 303–331 at 8 levels on a 512 × 512 test image |
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+<details>
+<summary><b>Further projects</b></summary>
+<br>
 
-**Machine Learning, Deep Learning & XAI**  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
+| Project | Summary |
+|:--|:--|
+| [EasePharma](https://github.com/NadeenMahmoud-DSAI/EasePharma) | Flask MVC application for medicine search, ordering and pharmacy administration, with customer and admin roles |
+| [Binary Arithmetic Encoder](https://github.com/NadeenMahmoud-DSAI/binary-arithmetic-encoder) | Java arithmetic coder with E1/E2 interval rescaling and bit packing |
+| [Othello AI](https://github.com/NadeenMahmoud-DSAI/Othello-AI-Python) | Minimax and alpha-beta search with corner, mobility and disc-difference heuristics |
+| [Sudoku CSP](https://github.com/NadeenMahmoud-DSAI/Sudoku) | Backtracking with MRV, LCV and forward checking, visualised step by step |
+| [Salary Prediction](https://github.com/NadeenMahmoud-DSAI/Machine-Learning-Salary-Prediction) | Weighted ensemble of Ridge, random forest, gradient boosting and MLP regressors on log salary |
+| [Razor Pharmacy Manager](https://github.com/NadeenMahmoud-DSAI/Razor-Pharmacy-Manager) | ASP.NET Core Razor Pages and EF Core application for medicines, batches, suppliers and customers |
+| [UK Trains Dashboard](https://github.com/NadeenMahmoud-DSAI/UK-Trains-Power-BI-Dashboard) | Power BI analysis of UK rail punctuality and delays |
 
-**Data Science, Big Data & Visualization**  
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![PySpark](https://img.shields.io/badge/PySpark-%23E25A1C.svg?style=for-the-badge&logo=Apache%20Spark&logoColor=white)
+</details>
 
-**Development & Research Environments**  
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Overleaf](https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)
+<br>
 
----
+## Technical expertise
 
-### Featured Projects
+| Capability | Tools and where they are used |
+|:--|:--|
+| **Deep learning** | PyTorch, TensorFlow/Keras, torchvision<br><sub>ResNet-18 transfer learning; CNN and LSTM EEG models; RNN/LSTM language models</sub> |
+| **Classical machine learning** | scikit-learn<br><sub>Linear SVM with grouped CV; ensembles for regression and classification</sub> |
+| **Interpretability** | Captum, Grad-CAM<br><sub>Saliency, Integrated Gradients and feature ablation on EEG; Grad-CAM on leaf images</sub> |
+| **Signal and image processing** | NumPy, SciPy, Java<br><sub>EEG normalisation and connectivity features; DPCM and arithmetic coding</sub> |
+| **Retrieval and LLM systems** | sentence-transformers, FAISS, LangChain, LangGraph, Ollama<br><sub>Clinic RAG assistant; eTax multi-agent kiosk</sub> |
+| **Speech** | faster-whisper, WebRTC VAD, pyttsx3<br><sub>Kiosk voice loop</sub> |
+| **Data engineering and analytics** | pandas, SQL, SQL Server (ODBC), Power BI, amCharts<br><sub>ODBC extraction service; rail and retail dashboards</sub> |
+| **Software engineering** | Flask, ASP.NET Core, Entity Framework Core, Docker, Git<br><sub>EasePharma; Razor Pharmacy Manager</sub> |
 
-| Project | Description | Stack / Tools |
-|---------|-------------|---------------|
-| **BCI Prosthetics Controller (WIP)** | Engineering an interface to process real-time EEG signals for the actuation of moving prosthetics, bridging neuroscience and applied machine learning. | Python, OpenBCI, Muse 2, Signal Processing |
-| **XAI Model Evaluator** | Systematically auditing opaque classification models to extract feature importance and behavioral insights, improving algorithmic transparency. | Python, Scikit-learn, SHAP, LIME, ALE |
-| **EasePharma** | Developed a web-based platform facilitating local medicine discovery, stock comparison, and ordering mechanisms for end-users. | HTML, Web Technologies |
-| **Deep Learning Implementations** | Repository of academic implementations and experiments focused on sequential and spatial data processing. | TensorFlow, Keras, CNNs, LSTMs, Transformers |
+<br>
 
----
+<!--
+## Current work
 
-### GitHub Metrics
+Not yet published: the previous description (an EEG-controlled prosthetic using
+OpenBCI and Muse 2) may be out of date. Replace this comment with a confirmed
+two- or three-sentence description of the graduation project: the question,
+the data, and the current stage.
+-->
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NadeenMahmoud-DSAI&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NadeenMahmoud-DSAI&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="48%" />
-</p>
+## Contact
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=NadeenMahmoud-DSAI&theme=radical&margin-w=15&column=4&no-bg=true" alt="Trophies" />
-  </a>
-</p>
+[LinkedIn](https://linkedin.com/in/nadeen-mahmoud) · [nadeen.ndmahmoud@gmail.com](mailto:nadeen.ndmahmoud@gmail.com) · Cairo, Egypt
